@@ -1,3 +1,11 @@
+path: ./content/blogs/i-put-an-ai-chat-in-your-browser-tab-and-killed-the-token-bill.md
+link: /blogs/i-put-an-ai-chat-in-your-browser-tab-and-killed-the-token-bill
+title: I PUT AN AI CHAT IN YOUR BROWSER TAB AND KILLED THE TOKEN BILL
+image: https://cdn.jsdelivr.net/gh/sanix-darker/sanixdk.xyz@master/content/assets/i-put-an-ai-chat-in-your-browser-tab-and-killed-the-token-bill/moochy-head.png
+date: 2026-11-17 10:15AM
+tags: #got4 #moochy #webgpu #wasm #llm #ai
+time: 6 min
+
 path: ./content/blogs/i-reached-my-limits-with-github.md
 link: /blogs/i-reached-my-limits-with-github
 title: I REACHED MY LIMITS WITH GITHUB
