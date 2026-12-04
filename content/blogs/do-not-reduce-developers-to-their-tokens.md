@@ -1,4 +1,4 @@
-![](https://cdn.jsdelivr.net/gh/sanix-darker/sanixdk.xyz@master/content/assets/do-not-reduce-developers-to-their-tokens/head.jpg)
+<img src="https://cdn.jsdelivr.net/gh/sanix-darker/sanixdk.xyz@master/content/assets/do-not-reduce-developers-to-their-tokens/head.jpg" alt="" />
 
 ## DO NOT REDUCE DEVELOPERS TO THEIR TOKENS
 
