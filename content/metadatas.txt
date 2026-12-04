@@ -1,3 +1,11 @@
+path: ./content/blogs/do-not-reduce-developers-to-their-tokens.md
+link: /blogs/do-not-reduce-developers-to-their-tokens
+title: DO NOT REDUCE DEVELOPERS TO THEIR TOKENS
+image: https://cdn.jsdelivr.net/gh/sanix-darker/sanixdk.xyz@master/content/assets/do-not-reduce-developers-to-their-tokens/head.jpg
+date: 2026-12-07 12:00AM
+tags: #engineering #ai #software-development
+time: 2 min
+
 path: ./content/blogs/i-put-an-ai-chat-in-your-browser-tab-and-killed-the-token-bill.md
 link: /blogs/i-put-an-ai-chat-in-your-browser-tab-and-killed-the-token-bill
 title: I PUT AN AI CHAT IN YOUR BROWSER TAB AND KILLED THE TOKEN BILL
